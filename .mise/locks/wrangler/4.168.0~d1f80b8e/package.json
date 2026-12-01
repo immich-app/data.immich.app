@@ -9,6 +9,6 @@
     }
   },
   "dependencies": {
-    "wrangler": "4.165.0"
+    "wrangler": "4.168.0"
   }
 }
