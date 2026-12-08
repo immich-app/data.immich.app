@@ -2,7 +2,7 @@
 opentofu = "1.13.11"
 terragrunt = "1.2.3"
 node = "26.14.0"
-wrangler = "4.170.0"
+wrangler = "4.171.0"
 
 [tasks.deploy]
 run = "wrangler pages deploy ${BUILD_DIR} --project-name=${PROJECT_NAME} --branch=${BRANCH_NAME}"
