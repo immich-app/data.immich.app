@@ -1,7 +1,7 @@
 [tools]
 opentofu = "1.13.11"
 terragrunt = "1.2.4"
-node = "26.14.0"
+node = "26.15.0"
 wrangler = "4.171.0"
 
 [tasks.deploy]
