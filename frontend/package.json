@@ -4,13 +4,13 @@
   "private": true,
   "scripts": {
     "start": "vite dev",
-    "build": "npm run sync && vite build",
+    "build": "pnpm run sync && vite build",
     "preview": "vite preview",
-    "check": "npm run sync && svelte-check --tsconfig ./tsconfig.json",
+    "check": "pnpm run sync && svelte-check --tsconfig ./tsconfig.json",
     "sync": "svelte-kit sync",
     "test": "vitest",
     "lint": "prettier --check . && eslint . --max-warnings 0",
-    "lint:fix": "npm run lint -- --fix",
+    "lint:fix": "pnpm run lint -- --fix",
     "format": "prettier --check .",
     "format:fix": "prettier --write ."
   },
