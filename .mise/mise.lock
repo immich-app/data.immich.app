@@ -130,10 +130,10 @@ url = "https://github.com/gruntwork-io/terragrunt/releases/download/v1.2.4/terra
 url_api = "https://api.github.com/repos/gruntwork-io/terragrunt/releases/assets/827260292"
 
 [[tools.wrangler]]
-version = "4.175.0"
-aube = { path = "locks/wrangler/4.175.0~d1f80b8e", digest = "sha256:984ecd520bf2c69b02d3b48afaf8a09f7c5b996e1352a0394f1a53d6e0107ab3" }
+version = "4.176.2"
+aube = { path = "locks/wrangler/4.176.2~d1f80b8e", digest = "sha256:47e7924afcb92b0cc89d95a81498cfaa3c315f412285c0c5dc22c1ad2d264781" }
 backend = "npm:wrangler"
-specifiers = ["4.175.0"]
+specifiers = ["4.176.2"]
 
 [tools.wrangler.options]
 allow_builds = '["esbuild", "sharp", "workerd"]'
