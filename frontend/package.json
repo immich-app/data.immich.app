@@ -10,7 +10,7 @@
     "sync": "svelte-kit sync",
     "test": "vitest",
     "lint": "prettier --check . && eslint . --max-warnings 0",
-    "lint:fix": "pnpm run lint -- --fix",
+    "lint:fix": "pnpm run lint --fix",
     "format": "prettier --check .",
     "format:fix": "prettier --write ."
   },
