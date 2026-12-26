@@ -1,0 +1,9 @@
+packages:
+  - backend
+  - frontend
+
+engineStrict: true
+
+allowBuilds:
+  esbuild: true
+  workerd: true
