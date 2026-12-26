@@ -1,13 +1,12 @@
-import { defineWorkersConfig } from '@cloudflare/vitest-plugin/config';
+import { cloudflareTest } from '@cloudflare/vitest-plugin';
+import { defineConfig } from 'vitest/config';
 
-export default defineWorkersConfig({
+export default defineConfig({
+  plugins: [cloudflareTest({ wrangler: { configPath: './wrangler.toml' } })],
+  resolve: { tsconfigPaths: true },
   test: {
     globals: true,
-    poolOptions: {
-      workers: {
-        wrangler: { configPath: './wrangler.toml' },
-      },
-    },
+    passWithNoTests: true,
     // globalSetup: './test/globalSetup.ts',
     coverage: {
       provider: 'istanbul',
