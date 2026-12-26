@@ -14,11 +14,14 @@ env:
 
 jobs:
   test:
-    name: Test
+    strategy:
+      matrix:
+        name: [backend, frontend]
+    name: Test ${{ matrix.name }}
     runs-on: ubuntu-latest
     defaults:
       run:
-        working-directory: ./frontend
+        working-directory: ./${{ matrix.name }}
 
     steps:
       - name: Checkout code
