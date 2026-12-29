@@ -1,5 +1,5 @@
 [tools]
-opentofu = "1.13.12"
+opentofu = "1.13.13"
 terragrunt = "1.2.4"
 node = "26.15.1"
 pnpm = "12.30.1"
